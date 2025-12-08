@@ -20,7 +20,7 @@
 
 ### AI
 
-&ensp;![AI Stack](https://go-skill-icons.vercel.app/api/icons?i=fastapi,python)
+ &ensp;![AI Stack](https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,pytorch,huggingface,git)
 
 <br>
 
@@ -92,3 +92,4 @@
 <div align="center">
   <p>2025 팀 소수소</p>
 </div>
+
