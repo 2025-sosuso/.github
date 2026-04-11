@@ -20,7 +20,7 @@
 
 ### AI
 
- &ensp;![AI Stack](https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,pytorch,huggingface,git)
+ &ensp;![AI Stack](https://go-skill-icons.vercel.app/api/icons?i=python,fastapi,pytorch,huggingface)
 
 <br>
 
